@@ -1,5 +1,5 @@
 // Q4. WAP to calculate product of two floating point numbers
-package assignment;
+
 import java.util.Scanner;
 
 public class ass_06_02 {

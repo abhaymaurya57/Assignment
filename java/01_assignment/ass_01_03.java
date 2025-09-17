@@ -1,4 +1,3 @@
-package assignment;
 
 public class ass_01_03 {
     // int a = 4567L;
